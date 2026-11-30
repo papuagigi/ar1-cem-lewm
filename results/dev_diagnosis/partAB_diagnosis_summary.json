@@ -1,0 +1,123 @@
+{
+  "n_branched_states": 72,
+  "mean_action_diff_l2": 0.23,
+  "median_action_diff_l2": 0.1582,
+  "mean_delta_pred_cost": -1.6235,
+  "mean_delta_exact_subgoal_cost": -1.4531,
+  "median_delta_exact_subgoal_cost": -0.0034,
+  "mean_delta_phys_err_1block": 0.1377,
+  "n_pred_improved": 72,
+  "exact_worsened_despite_pred_improved": 24,
+  "exact_improved_when_pred_improved": 37,
+  "closed_loop_single_block_branch": {
+    "both_succ": 47,
+    "only_10_loss": 7,
+    "only_30_recovery": 0,
+    "both_fail": 18,
+    "hindsight_two_branch_note": "Diagnostic on 1-block branches only; not an upper bound over all policies",
+    "hindsight_two_branch_rate_pct": 75.0,
+    "branch_10_rate_pct": 75.0,
+    "branch_30_rate_pct": 65.28
+  },
+  "online_signals": {
+    "elite_std_mean_10": {
+      "auroc_state_is_hard_both_fail": 0.5833,
+      "auroc_exact_1block_improved": 0.7637,
+      "spearman_with_exact_1block_gain": 0.5182,
+      "spearman_p_exact": 0.0,
+      "spearman_with_action_shift": 0.8478,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.10824,
+      "q75": 0.14989
+    },
+    "elite_first_act_std_10": {
+      "auroc_state_is_hard_both_fail": 0.5257,
+      "auroc_exact_1block_improved": 0.7042,
+      "spearman_with_exact_1block_gain": 0.4017,
+      "spearman_p_exact": 0.0005,
+      "spearman_with_action_shift": 0.7931,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.08821,
+      "q75": 0.12759
+    },
+    "mean_shift_5_to_10": {
+      "auroc_state_is_hard_both_fail": 0.5988,
+      "auroc_exact_1block_improved": 0.7846,
+      "spearman_with_exact_1block_gain": 0.5542,
+      "spearman_p_exact": 0.0,
+      "spearman_with_action_shift": 0.8851,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.9796,
+      "q75": 1.6254
+    },
+    "rel_cost_drop_5_to_10": {
+      "auroc_state_is_hard_both_fail": 0.5154,
+      "auroc_exact_1block_improved": 0.8008,
+      "spearman_with_exact_1block_gain": 0.5726,
+      "spearman_p_exact": 0.0,
+      "spearman_with_action_shift": 0.7844,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.03312,
+      "q75": 0.16033
+    },
+    "elite_cost_spread_10": {
+      "auroc_state_is_hard_both_fail": 0.322,
+      "auroc_exact_1block_improved": 0.6873,
+      "spearman_with_exact_1block_gain": 0.3068,
+      "spearman_p_exact": 0.0088,
+      "spearman_with_action_shift": 0.4826,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.03646,
+      "q75": 0.07462
+    },
+    "cost_ratio_10_over_prior": {
+      "auroc_state_is_hard_both_fail": 0.7181,
+      "auroc_exact_1block_improved": 0.5838,
+      "spearman_with_exact_1block_gain": 0.3056,
+      "spearman_p_exact": 0.009,
+      "spearman_with_action_shift": 0.3969,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.1297,
+      "q75": 0.3372
+    },
+    "selected_cost_10": {
+      "auroc_state_is_hard_both_fail": 0.5113,
+      "auroc_exact_1block_improved": 0.6888,
+      "spearman_with_exact_1block_gain": 0.3896,
+      "spearman_p_exact": 0.0007,
+      "spearman_with_action_shift": 0.4861,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 1.75017,
+      "q75": 5.91011
+    },
+    "clip_frac_10": {
+      "auroc_state_is_hard_both_fail": 0.5,
+      "auroc_exact_1block_improved": 0.5,
+      "spearman_with_exact_1block_gain": NaN,
+      "spearman_p_exact": NaN,
+      "spearman_with_action_shift": NaN,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 0.0,
+      "q75": 0.0
+    },
+    "retrieval_dist": {
+      "auroc_state_is_hard_both_fail": 0.9239,
+      "auroc_exact_1block_improved": 0.4819,
+      "spearman_with_exact_1block_gain": -0.0318,
+      "spearman_p_exact": 0.7909,
+      "spearman_with_action_shift": 0.0475,
+      "auroc_30_recovery_all": null,
+      "auroc_30_vs_10_discordant": null,
+      "q50": 35.49121,
+      "q75": 111.38254
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source_type": "new_simulator_rollout",
+  "n_queries": 24,
+  "memory_fraction": 0.25,
+  "local_iter10_succ": 13,
+  "local_iter10_rate_pct": 54.17,
+  "local_iter30_succ": 12,
+  "local_iter30_rate_pct": 50.0,
+  "published_mem25_iter30_succ": 15,
+  "published_mem25_iter30_rate_pct": 62.5,
+  "episode_agreement_local30_vs_pub30": "21/24",
+  "paired_10_vs_30": {
+    "both_succ": 12,
+    "only_10": 1,
+    "only_30": 0,
+    "both_fail": 11
+  },
+  "mean_blocks_10": 123082.0,
+  "mean_blocks_30": 373207.9,
+  "mean_wall_sec_10": 13.78,
+  "mean_wall_sec_30": 25.59
+}

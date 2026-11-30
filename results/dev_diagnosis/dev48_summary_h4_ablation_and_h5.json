@@ -1,0 +1,104 @@
+{
+  "colored_cem_10": {
+    "policy": "colored_cem_10",
+    "config": {
+      "iterations": 10,
+      "rho": 0.75,
+      "keep_elites": 0,
+      "temp_gamma": 0.0,
+      "alpha": 1.0,
+      "use_warm": false,
+      "init_sigma": 0.5,
+      "topk_anchor": 1
+    },
+    "n": 48,
+    "succ": 37,
+    "rate_pct": 77.08,
+    "diff_vs_fixed30_pp": 0.0,
+    "diff_vs_fixed10_pp": 8.33,
+    "mean_blocks": 101567.7,
+    "block_savings_vs_fixed30_pct": 67.2,
+    "mean_wall_sec": 6.17,
+    "total_wall_sec": 298.3,
+    "paired_vs_fixed30": {
+      "both_succ": 33,
+      "pol_only": 4,
+      "fixed30_only": 4,
+      "both_fail": 7
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 28,
+      "pol_only": 9,
+      "fixed10_only": 5,
+      "both_fail": 6
+    }
+  },
+  "icem_mppi_8": {
+    "policy": "icem_mppi_8",
+    "config": {
+      "iterations": 8,
+      "rho": 0.75,
+      "keep_elites": 10,
+      "temp_gamma": 2.0,
+      "alpha": 0.8,
+      "use_warm": false,
+      "init_sigma": 0.5,
+      "topk_anchor": 1
+    },
+    "n": 48,
+    "succ": 35,
+    "rate_pct": 72.92,
+    "diff_vs_fixed30_pp": -4.17,
+    "diff_vs_fixed10_pp": 4.17,
+    "mean_blocks": 84170.1,
+    "block_savings_vs_fixed30_pct": 72.82,
+    "mean_wall_sec": 5.55,
+    "total_wall_sec": 267.4,
+    "paired_vs_fixed30": {
+      "both_succ": 33,
+      "pol_only": 2,
+      "fixed30_only": 4,
+      "both_fail": 9
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 30,
+      "pol_only": 5,
+      "fixed10_only": 3,
+      "both_fail": 10
+    }
+  },
+  "multi_anchor_icem_10": {
+    "policy": "multi_anchor_icem_10",
+    "config": {
+      "iterations": 10,
+      "rho": 0.75,
+      "keep_elites": 10,
+      "temp_gamma": 2.0,
+      "alpha": 0.8,
+      "use_warm": false,
+      "init_sigma": 0.5,
+      "topk_anchor": 4
+    },
+    "n": 48,
+    "succ": 33,
+    "rate_pct": 68.75,
+    "diff_vs_fixed30_pp": -8.33,
+    "diff_vs_fixed10_pp": 0.0,
+    "mean_blocks": 108634.9,
+    "block_savings_vs_fixed30_pct": 64.91,
+    "mean_wall_sec": 7.63,
+    "total_wall_sec": 366.9,
+    "paired_vs_fixed30": {
+      "both_succ": 32,
+      "pol_only": 1,
+      "fixed30_only": 5,
+      "both_fail": 10
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 28,
+      "pol_only": 5,
+      "fixed10_only": 5,
+      "both_fail": 10
+    }
+  }
+}

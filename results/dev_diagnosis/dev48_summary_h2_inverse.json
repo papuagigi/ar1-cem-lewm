@@ -1,0 +1,52 @@
+{
+  "gate_trust_stable": {
+    "policy": "gate_trust_stable",
+    "n": 48,
+    "succ": 33,
+    "rate_pct": 68.75,
+    "diff_vs_fixed30_pp": -8.33,
+    "diff_vs_fixed10_pp": 0.0,
+    "ext_rate_pct": 20.82,
+    "mean_blocks": 158262.0,
+    "block_savings_vs_fixed30_pct": 48.89,
+    "mean_wall_sec": 10.95,
+    "total_wall_sec": 528.5,
+    "paired_vs_fixed30": {
+      "both_succ": 31,
+      "pol_only": 2,
+      "fixed30_only": 6,
+      "both_fail": 9
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 31,
+      "pol_only": 2,
+      "fixed10_only": 2,
+      "both_fail": 13
+    }
+  },
+  "gate_low_shift_q25": {
+    "policy": "gate_low_shift_q25",
+    "n": 48,
+    "succ": 34,
+    "rate_pct": 70.83,
+    "diff_vs_fixed30_pp": -6.25,
+    "diff_vs_fixed10_pp": 2.08,
+    "ext_rate_pct": 21.95,
+    "mean_blocks": 157010.2,
+    "block_savings_vs_fixed30_pct": 49.29,
+    "mean_wall_sec": 11.03,
+    "total_wall_sec": 530.3,
+    "paired_vs_fixed30": {
+      "both_succ": 31,
+      "pol_only": 3,
+      "fixed30_only": 6,
+      "both_fail": 8
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 31,
+      "pol_only": 3,
+      "fixed10_only": 2,
+      "both_fail": 12
+    }
+  }
+}

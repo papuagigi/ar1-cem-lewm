@@ -1,0 +1,11 @@
+.venv/
+cache/
+repos/
+docs/papers/
+docs/papers_txt/
+__pycache__/
+*.pyc
+.DS_Store
+logs/*.log
+
+data_ro/

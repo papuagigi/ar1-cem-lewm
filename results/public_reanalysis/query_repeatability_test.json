@@ -1,0 +1,58 @@
+{
+  "pusht": {
+    "counts_10only_per_condition": {
+      "clean": 5,
+      "prefix_a": 9,
+      "prefix_b": 13
+    },
+    "counts_30only_per_condition": {
+      "clean": 5,
+      "prefix_a": 7,
+      "prefix_b": 7
+    },
+    "observed_pairwise_same_direction_overlaps": 9,
+    "observed_10only_pairwise_overlaps": 3,
+    "observed_30only_pairwise_overlaps": 6,
+    "permutation_p_value": 0.0011599768004639907,
+    "repeated_10only_queries": [
+      76,
+      112,
+      122
+    ],
+    "repeated_30only_queries": [
+      5,
+      40,
+      86,
+      89
+    ]
+  },
+  "tworoom": {
+    "counts_10only_per_condition": {
+      "clean": 7,
+      "prefix_a": 5,
+      "prefix_b": 8
+    },
+    "counts_30only_per_condition": {
+      "clean": 12,
+      "prefix_a": 5,
+      "prefix_b": 12
+    },
+    "observed_pairwise_same_direction_overlaps": 13,
+    "observed_10only_pairwise_overlaps": 6,
+    "observed_30only_pairwise_overlaps": 7,
+    "permutation_p_value": 1.999960000799984e-05,
+    "repeated_10only_queries": [
+      10,
+      13,
+      37,
+      127
+    ],
+    "repeated_30only_queries": [
+      28,
+      53,
+      88,
+      104,
+      125
+    ]
+  }
+}

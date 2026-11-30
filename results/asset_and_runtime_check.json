@@ -1,0 +1,17 @@
+{
+  "n_rows": 2336736,
+  "n_episodes": 18685,
+  "train_bank_episodes": 16688,
+  "train_bank_frames": 2081228,
+  "bank_25pct_episodes": 4172,
+  "bank_25pct_frames": 520071,
+  "bank_10pct_episodes": 1668,
+  "bank_10pct_frames": 209175,
+  "ap_confirm_episodes": 128,
+  "unused_heldout_episodes": 1869,
+  "eligible_heldout_H140": 450,
+  "benchmarks": {
+    "cpu_cem30_ms": 497.61,
+    "mps_cem30_ms": 272.5
+  }
+}

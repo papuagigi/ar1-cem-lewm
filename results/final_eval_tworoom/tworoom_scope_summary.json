@@ -1,0 +1,62 @@
+{
+  "task": "tworoom",
+  "n_eval": 64,
+  "policies": {
+    "fixed_10": {
+      "n": 64,
+      "succ": 27,
+      "rate_pct": 42.19,
+      "mean_blocks": 90435.2,
+      "block_savings_vs_fixed30_pct": 67.1,
+      "mean_wall_sec": 4.85
+    },
+    "colored_cem_10": {
+      "n": 64,
+      "succ": 58,
+      "rate_pct": 90.62,
+      "mean_blocks": 57788.5,
+      "block_savings_vs_fixed30_pct": 78.97,
+      "mean_wall_sec": 3.36
+    },
+    "fixed_30": {
+      "n": 64,
+      "succ": 26,
+      "rate_pct": 40.62,
+      "mean_blocks": 274842.3,
+      "block_savings_vs_fixed30_pct": 0.0,
+      "mean_wall_sec": 11.75
+    }
+  },
+  "paired_comparisons": {
+    "colored_cem_10_vs_fixed_10": {
+      "diff_pp": 48.44,
+      "ci95_lo_pp": 35.94,
+      "ci95_hi_pp": 60.94,
+      "both_succ": 27,
+      "a_only": 31,
+      "b_only": 0,
+      "both_fail": 6,
+      "mcnemar_exact_p": 0.0
+    },
+    "colored_cem_10_vs_fixed_30": {
+      "diff_pp": 50.0,
+      "ci95_lo_pp": 37.5,
+      "ci95_hi_pp": 62.5,
+      "both_succ": 26,
+      "a_only": 32,
+      "b_only": 0,
+      "both_fail": 6,
+      "mcnemar_exact_p": 0.0
+    },
+    "fixed_30_vs_fixed_10": {
+      "diff_pp": -1.56,
+      "ci95_lo_pp": -4.69,
+      "ci95_hi_pp": 0.0,
+      "both_succ": 26,
+      "a_only": 0,
+      "b_only": 1,
+      "both_fail": 37,
+      "mcnemar_exact_p": 1.0
+    }
+  }
+}

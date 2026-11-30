@@ -1,0 +1,87 @@
+{
+  "proposed_policy": "colored_cem_10",
+  "policies": {
+    "fixed_10": {
+      "n": 128,
+      "succ": 71,
+      "rate_pct": 55.47,
+      "mean_blocks": 122401.9,
+      "median_blocks": 90060.0,
+      "block_savings_vs_fixed30_pct": 63.17,
+      "mean_wall_sec": 6.69,
+      "mean_steps": 203.01
+    },
+    "fixed_30": {
+      "n": 128,
+      "succ": 87,
+      "rate_pct": 67.97,
+      "mean_blocks": 332300.4,
+      "median_blocks": 252056.0,
+      "block_savings_vs_fixed30_pct": 0.0,
+      "mean_wall_sec": 14.26,
+      "mean_steps": 183.6
+    },
+    "random_matched": {
+      "n": 128,
+      "succ": 78,
+      "rate_pct": 60.94,
+      "mean_blocks": 152210.8,
+      "median_blocks": 120056.0,
+      "block_savings_vs_fixed30_pct": 54.19,
+      "mean_wall_sec": 7.73,
+      "mean_steps": 193.96
+    },
+    "proposed": {
+      "n": 128,
+      "succ": 87,
+      "rate_pct": 67.97,
+      "mean_blocks": 110604.9,
+      "median_blocks": 84056.0,
+      "block_savings_vs_fixed30_pct": 66.72,
+      "mean_wall_sec": 6.29,
+      "mean_steps": 183.16
+    }
+  },
+  "paired_comparisons": {
+    "proposed_vs_fixed_10": {
+      "diff_pp": 12.5,
+      "ci95_lo_pp": 4.69,
+      "ci95_hi_pp": 20.31,
+      "both_succ": 65,
+      "a_only": 22,
+      "b_only": 6,
+      "both_fail": 35,
+      "mcnemar_exact_p": 0.003719
+    },
+    "proposed_vs_fixed_30": {
+      "diff_pp": 0.0,
+      "ci95_lo_pp": -7.81,
+      "ci95_hi_pp": 7.03,
+      "both_succ": 75,
+      "a_only": 12,
+      "b_only": 12,
+      "both_fail": 29,
+      "mcnemar_exact_p": 1.0
+    },
+    "proposed_vs_random_matched": {
+      "diff_pp": 7.03,
+      "ci95_lo_pp": -1.56,
+      "ci95_hi_pp": 15.62,
+      "both_succ": 67,
+      "a_only": 20,
+      "b_only": 11,
+      "both_fail": 30,
+      "mcnemar_exact_p": 0.149613
+    },
+    "fixed_30_vs_fixed_10": {
+      "diff_pp": 12.5,
+      "ci95_lo_pp": 3.91,
+      "ci95_hi_pp": 21.09,
+      "both_succ": 62,
+      "a_only": 25,
+      "b_only": 9,
+      "both_fail": 32,
+      "mcnemar_exact_p": 0.009041
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "papers": {
+    "lewm": {
+      "arxiv": "2603.19312v3",
+      "repo": "https://github.com/lucas-maes/le-wm",
+      "commit": "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac",
+      "license": "CC BY 4.0 (paper), MIT (code)"
+    },
+    "anchored_planning": {
+      "arxiv": "2609.30036v4",
+      "repo": "https://github.com/daybraeklaxry/Aim-Short-to-Reach-Far",
+      "commit": "984327424ca7a2e52c75a8279197750d9d0b7c8e",
+      "license": "CC BY 4.0 (paper), MIT (code)"
+    },
+    "metro_wm": {
+      "arxiv": "2609.31868v3",
+      "repo": "https://github.com/SamsungLabs/metro-wm",
+      "license": "CC BY-NC-SA 4.0 (paper)"
+    }
+  },
+  "readonly_local_assets": {
+    "pusht_weights": {
+      "path": "/Users/juyeonkim/grad-project-cache/stable-wm/hf_pusht/weights.pt",
+      "hf_repo": "quentinll/lewm-pusht",
+      "hf_commit": "22b330c28c27ead4bfd1888615af1340e3fe9052",
+      "sha256": "48938400ae3464c9680731287f583a9cb516f55a8ec64ea13a91be47fb15b607",
+      "bytes": 72290721,
+      "verified_match": true
+    },
+    "pusht_config": {
+      "path": "/Users/juyeonkim/grad-project-cache/stable-wm/hf_pusht/config.json",
+      "sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09",
+      "bytes": 1313
+    },
+    "pusht_dataset_h5": {
+      "path": "/Users/juyeonkim/grad-project-cache/stable-wm/datasets/pusht_expert_train.h5",
+      "hf_repo": "datasets/quentinll/lewm-pusht",
+      "hf_commit": "655cd446b9929369d7d406001da85c15d1457850",
+      "bytes": 46300921856
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "adaptive_horizon_late_colored_10": {
+    "policy": "adaptive_horizon_late_colored_10",
+    "config": {
+      "iterations": 10,
+      "rho": 0.75,
+      "keep_elites": 0,
+      "temp_gamma": 0.0,
+      "alpha": 1.0,
+      "init_sigma": 0.5,
+      "horizon_mode": "late",
+      "grid": [
+        5,
+        15,
+        30,
+        60,
+        100
+      ]
+    },
+    "n": 48,
+    "succ": 29,
+    "rate_pct": 60.42,
+    "diff_vs_fixed30_pp": -16.67,
+    "diff_vs_fixed10_pp": -8.33,
+    "mean_blocks": 115702.1,
+    "block_savings_vs_fixed30_pct": 62.63,
+    "mean_wall_sec": 7.11,
+    "total_wall_sec": 342.3,
+    "paired_vs_fixed30": {
+      "both_succ": 27,
+      "pol_only": 2,
+      "fixed30_only": 10,
+      "both_fail": 9
+    }
+  },
+  "adaptive_horizon_full_colored_10": {
+    "policy": "adaptive_horizon_full_colored_10",
+    "config": {
+      "iterations": 10,
+      "rho": 0.75,
+      "keep_elites": 0,
+      "temp_gamma": 0.0,
+      "alpha": 1.0,
+      "init_sigma": 0.5,
+      "horizon_mode": "full",
+      "grid": [
+        5,
+        15,
+        30,
+        60,
+        100
+      ]
+    },
+    "n": 48,
+    "succ": 27,
+    "rate_pct": 56.25,
+    "diff_vs_fixed30_pp": -20.83,
+    "diff_vs_fixed10_pp": -12.5,
+    "mean_blocks": 118954.2,
+    "block_savings_vs_fixed30_pct": 61.58,
+    "mean_wall_sec": 8.16,
+    "total_wall_sec": 392.4,
+    "paired_vs_fixed30": {
+      "both_succ": 25,
+      "pol_only": 2,
+      "fixed30_only": 12,
+      "both_fail": 9
+    }
+  },
+  "colored_cem_20": {
+    "policy": "colored_cem_20",
+    "config": {
+      "iterations": 20,
+      "rho": 0.75,
+      "keep_elites": 0,
+      "temp_gamma": 0.0,
+      "alpha": 1.0,
+      "init_sigma": 0.5,
+      "horizon_mode": "open_loop",
+      "grid": []
+    },
+    "n": 48,
+    "succ": 30,
+    "rate_pct": 62.5,
+    "diff_vs_fixed30_pp": -14.58,
+    "diff_vs_fixed10_pp": -6.25,
+    "mean_blocks": 229701.5,
+    "block_savings_vs_fixed30_pct": 25.81,
+    "mean_wall_sec": 11.27,
+    "total_wall_sec": 541.6,
+    "paired_vs_fixed30": {
+      "both_succ": 29,
+      "pol_only": 1,
+      "fixed30_only": 8,
+      "both_fail": 10
+    }
+  }
+}

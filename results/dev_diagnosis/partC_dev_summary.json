@@ -1,0 +1,185 @@
+{
+  "gate_signal": "mean_shift_5_to_10",
+  "threshold_q75": 1.6254,
+  "p_ext_emp": 0.144,
+  "all_48": {
+    "modes": {
+      "fixed_10": {
+        "n": 48,
+        "succ": 33,
+        "rate_pct": 68.75,
+        "mean_blocks": 111136.5,
+        "ext_rate_pct": 0.0,
+        "mean_wall_sec": 10.19
+      },
+      "fixed_30": {
+        "n": 48,
+        "succ": 37,
+        "rate_pct": 77.08,
+        "mean_blocks": 309631.3,
+        "ext_rate_pct": 100.0,
+        "mean_wall_sec": 20.35
+      },
+      "gate_mean_shift_5_to_10": {
+        "n": 48,
+        "succ": 31,
+        "rate_pct": 64.58,
+        "mean_blocks": 146513.3,
+        "ext_rate_pct": 14.4,
+        "mean_wall_sec": 9.87
+      },
+      "random_matched": {
+        "n": 48,
+        "succ": 36,
+        "rate_pct": 75.0,
+        "mean_blocks": 137757.9,
+        "ext_rate_pct": 15.22,
+        "mean_wall_sec": 9.47
+      }
+    },
+    "paired_10_vs_30": {
+      "both_succ": 31,
+      "fixed_10_only": 2,
+      "fixed_30_only": 6,
+      "both_fail": 9
+    },
+    "paired_gate_vs_30": {
+      "both_succ": 29,
+      "gate_mean_shift_5_to_10_only": 2,
+      "fixed_30_only": 8,
+      "both_fail": 9
+    },
+    "paired_gate_vs_10": {
+      "both_succ": 28,
+      "gate_mean_shift_5_to_10_only": 3,
+      "fixed_10_only": 5,
+      "both_fail": 12
+    },
+    "paired_gate_vs_random": {
+      "both_succ": 28,
+      "gate_mean_shift_5_to_10_only": 3,
+      "random_matched_only": 8,
+      "both_fail": 9
+    }
+  },
+  "dev_branch_0_23": {
+    "modes": {
+      "fixed_10": {
+        "n": 24,
+        "succ": 16,
+        "rate_pct": 66.67,
+        "mean_blocks": 113575.7,
+        "ext_rate_pct": 0.0,
+        "mean_wall_sec": 10.54
+      },
+      "fixed_30": {
+        "n": 24,
+        "succ": 16,
+        "rate_pct": 66.67,
+        "mean_blocks": 335699.6,
+        "ext_rate_pct": 100.0,
+        "mean_wall_sec": 23.3
+      },
+      "gate_mean_shift_5_to_10": {
+        "n": 24,
+        "succ": 13,
+        "rate_pct": 54.17,
+        "mean_blocks": 155456.9,
+        "ext_rate_pct": 13.22,
+        "mean_wall_sec": 10.46
+      },
+      "random_matched": {
+        "n": 24,
+        "succ": 15,
+        "rate_pct": 62.5,
+        "mean_blocks": 150951.9,
+        "ext_rate_pct": 15.38,
+        "mean_wall_sec": 10.28
+      }
+    },
+    "paired_10_vs_30": {
+      "both_succ": 14,
+      "fixed_10_only": 2,
+      "fixed_30_only": 2,
+      "both_fail": 6
+    },
+    "paired_gate_vs_30": {
+      "both_succ": 12,
+      "gate_mean_shift_5_to_10_only": 1,
+      "fixed_30_only": 4,
+      "both_fail": 7
+    },
+    "paired_gate_vs_10": {
+      "both_succ": 13,
+      "gate_mean_shift_5_to_10_only": 0,
+      "fixed_10_only": 3,
+      "both_fail": 8
+    },
+    "paired_gate_vs_random": {
+      "both_succ": 11,
+      "gate_mean_shift_5_to_10_only": 2,
+      "random_matched_only": 4,
+      "both_fail": 7
+    }
+  },
+  "dev_unseen_24_47": {
+    "modes": {
+      "fixed_10": {
+        "n": 24,
+        "succ": 17,
+        "rate_pct": 70.83,
+        "mean_blocks": 108697.4,
+        "ext_rate_pct": 0.0,
+        "mean_wall_sec": 9.85
+      },
+      "fixed_30": {
+        "n": 24,
+        "succ": 21,
+        "rate_pct": 87.5,
+        "mean_blocks": 283563.0,
+        "ext_rate_pct": 100.0,
+        "mean_wall_sec": 17.4
+      },
+      "gate_mean_shift_5_to_10": {
+        "n": 24,
+        "succ": 18,
+        "rate_pct": 75.0,
+        "mean_blocks": 137569.7,
+        "ext_rate_pct": 15.79,
+        "mean_wall_sec": 9.27
+      },
+      "random_matched": {
+        "n": 24,
+        "succ": 21,
+        "rate_pct": 87.5,
+        "mean_blocks": 124563.8,
+        "ext_rate_pct": 15.01,
+        "mean_wall_sec": 8.66
+      }
+    },
+    "paired_10_vs_30": {
+      "both_succ": 17,
+      "fixed_10_only": 0,
+      "fixed_30_only": 4,
+      "both_fail": 3
+    },
+    "paired_gate_vs_30": {
+      "both_succ": 17,
+      "gate_mean_shift_5_to_10_only": 1,
+      "fixed_30_only": 4,
+      "both_fail": 2
+    },
+    "paired_gate_vs_10": {
+      "both_succ": 15,
+      "gate_mean_shift_5_to_10_only": 3,
+      "fixed_10_only": 2,
+      "both_fail": 4
+    },
+    "paired_gate_vs_random": {
+      "both_succ": 17,
+      "gate_mean_shift_5_to_10_only": 1,
+      "random_matched_only": 4,
+      "both_fail": 2
+    }
+  }
+}

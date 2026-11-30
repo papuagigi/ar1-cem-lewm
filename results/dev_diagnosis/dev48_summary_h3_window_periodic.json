@@ -1,0 +1,52 @@
+{
+  "gate_goal_window": {
+    "policy": "gate_goal_window",
+    "n": 48,
+    "succ": 32,
+    "rate_pct": 66.67,
+    "diff_vs_fixed30_pp": -10.42,
+    "diff_vs_fixed10_pp": -2.08,
+    "ext_rate_pct": 26.04,
+    "mean_blocks": 168698.9,
+    "block_savings_vs_fixed30_pct": 45.52,
+    "mean_wall_sec": 12.01,
+    "total_wall_sec": 578.0,
+    "paired_vs_fixed30": {
+      "both_succ": 30,
+      "pol_only": 2,
+      "fixed30_only": 7,
+      "both_fail": 9
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 30,
+      "pol_only": 2,
+      "fixed10_only": 3,
+      "both_fail": 13
+    }
+  },
+  "periodic_1in4": {
+    "policy": "periodic_1in4",
+    "n": 48,
+    "succ": 35,
+    "rate_pct": 72.92,
+    "diff_vs_fixed30_pp": -4.17,
+    "diff_vs_fixed10_pp": 4.17,
+    "ext_rate_pct": 25.76,
+    "mean_blocks": 159632.7,
+    "block_savings_vs_fixed30_pct": 48.44,
+    "mean_wall_sec": 11.7,
+    "total_wall_sec": 563.0,
+    "paired_vs_fixed30": {
+      "both_succ": 32,
+      "pol_only": 3,
+      "fixed30_only": 5,
+      "both_fail": 8
+    },
+    "paired_vs_fixed10": {
+      "both_succ": 29,
+      "pol_only": 6,
+      "fixed10_only": 4,
+      "both_fail": 9
+    }
+  }
+}

@@ -1,0 +1,129 @@
+task,arm,start,outcomes,success_percent
+cube,LeWM planner,Standard,128,15.625
+cube,LeWM planner,Perturbed 1,128,11.71875
+cube,LeWM planner,Perturbed 2,128,13.28125
+cube,LeWM planner,Perturbed,256,12.5
+cube,CEM (final goal),Standard,128,7.03125
+cube,CEM (final goal),Perturbed 1,128,2.34375
+cube,CEM (final goal),Perturbed 2,128,3.125
+cube,CEM (final goal),Perturbed,256,2.734375
+cube,CEM (learned target),Standard,128,62.5
+cube,CEM (learned target),Perturbed 1,128,37.5
+cube,CEM (learned target),Perturbed 2,128,39.84375
+cube,CEM (learned target),Perturbed,256,38.671875
+cube,AP-CEM,Standard,128,46.875
+cube,AP-CEM,Perturbed 1,128,29.6875
+cube,AP-CEM,Perturbed 2,128,29.6875
+cube,AP-CEM,Perturbed,256,29.6875
+cube,Direct,Standard,128,82.03125
+cube,Direct,Perturbed 1,128,44.53125
+cube,Direct,Perturbed 2,128,50.78125
+cube,Direct,Perturbed,256,47.65625
+cube,Rank (final goal),Standard,128,62.5
+cube,Rank (final goal),Perturbed 1,128,39.84375
+cube,Rank (final goal),Perturbed 2,128,43.75
+cube,Rank (final goal),Perturbed,256,41.796875
+cube,Rank (learned target),Standard,128,91.40625
+cube,Rank (learned target),Perturbed 1,128,50.78125
+cube,Rank (learned target),Perturbed 2,128,49.21875
+cube,Rank (learned target),Perturbed,256,50.0
+cube,AP-rank,Standard,128,73.4375
+cube,AP-rank,Perturbed 1,128,43.75
+cube,AP-rank,Perturbed 2,128,47.65625
+cube,AP-rank,Perturbed,256,45.703125
+pusht,LeWM planner,Standard,128,7.03125
+pusht,LeWM planner,Perturbed 1,128,8.59375
+pusht,LeWM planner,Perturbed 2,128,10.15625
+pusht,LeWM planner,Perturbed,256,9.375
+pusht,CEM (final goal),Standard,128,2.34375
+pusht,CEM (final goal),Perturbed 1,128,2.34375
+pusht,CEM (final goal),Perturbed 2,128,3.125
+pusht,CEM (final goal),Perturbed,256,2.734375
+pusht,CEM (learned target),Standard,128,52.34375
+pusht,CEM (learned target),Perturbed 1,128,48.4375
+pusht,CEM (learned target),Perturbed 2,128,49.21875
+pusht,CEM (learned target),Perturbed,256,48.828125
+pusht,AP-CEM,Standard,128,69.53125
+pusht,AP-CEM,Perturbed 1,128,64.0625
+pusht,AP-CEM,Perturbed 2,128,65.625
+pusht,AP-CEM,Perturbed,256,64.84375
+pusht,Direct,Standard,128,51.5625
+pusht,Direct,Perturbed 1,128,19.53125
+pusht,Direct,Perturbed 2,128,16.40625
+pusht,Direct,Perturbed,256,17.96875
+pusht,Rank (final goal),Standard,128,25.78125
+pusht,Rank (final goal),Perturbed 1,128,13.28125
+pusht,Rank (final goal),Perturbed 2,128,12.5
+pusht,Rank (final goal),Perturbed,256,12.890625
+pusht,Rank (learned target),Standard,128,54.6875
+pusht,Rank (learned target),Perturbed 1,128,34.375
+pusht,Rank (learned target),Perturbed 2,128,36.71875
+pusht,Rank (learned target),Perturbed,256,35.546875
+pusht,AP-rank,Standard,128,66.40625
+pusht,AP-rank,Perturbed 1,128,47.65625
+pusht,AP-rank,Perturbed 2,128,47.65625
+pusht,AP-rank,Perturbed,256,47.65625
+reacher,LeWM planner,Standard,128,66.40625
+reacher,LeWM planner,Perturbed 1,128,69.53125
+reacher,LeWM planner,Perturbed 2,128,67.96875
+reacher,LeWM planner,Perturbed,256,68.75
+reacher,CEM (final goal),Standard,128,25.78125
+reacher,CEM (final goal),Perturbed 1,128,21.875
+reacher,CEM (final goal),Perturbed 2,128,23.4375
+reacher,CEM (final goal),Perturbed,256,22.65625
+reacher,CEM (learned target),Standard,128,54.6875
+reacher,CEM (learned target),Perturbed 1,128,57.03125
+reacher,CEM (learned target),Perturbed 2,128,60.9375
+reacher,CEM (learned target),Perturbed,256,58.984375
+reacher,AP-CEM,Standard,128,75.78125
+reacher,AP-CEM,Perturbed 1,128,82.8125
+reacher,AP-CEM,Perturbed 2,128,75.0
+reacher,AP-CEM,Perturbed,256,78.90625
+reacher,Direct,Standard,128,99.21875
+reacher,Direct,Perturbed 1,128,96.875
+reacher,Direct,Perturbed 2,128,96.875
+reacher,Direct,Perturbed,256,96.875
+reacher,Rank (final goal),Standard,128,90.625
+reacher,Rank (final goal),Perturbed 1,128,88.28125
+reacher,Rank (final goal),Perturbed 2,128,86.71875
+reacher,Rank (final goal),Perturbed,256,87.5
+reacher,Rank (learned target),Standard,128,95.3125
+reacher,Rank (learned target),Perturbed 1,128,96.875
+reacher,Rank (learned target),Perturbed 2,128,96.875
+reacher,Rank (learned target),Perturbed,256,96.875
+reacher,AP-rank,Standard,128,96.875
+reacher,AP-rank,Perturbed 1,128,96.09375
+reacher,AP-rank,Perturbed 2,128,95.3125
+reacher,AP-rank,Perturbed,256,95.703125
+tworoom,LeWM planner,Standard,128,17.1875
+tworoom,LeWM planner,Perturbed 1,128,14.0625
+tworoom,LeWM planner,Perturbed 2,128,19.53125
+tworoom,LeWM planner,Perturbed,256,16.796875
+tworoom,CEM (final goal),Standard,128,1.5625
+tworoom,CEM (final goal),Perturbed 1,128,1.5625
+tworoom,CEM (final goal),Perturbed 2,128,1.5625
+tworoom,CEM (final goal),Perturbed,256,1.5625
+tworoom,CEM (learned target),Standard,128,53.125
+tworoom,CEM (learned target),Perturbed 1,128,53.90625
+tworoom,CEM (learned target),Perturbed 2,128,56.25
+tworoom,CEM (learned target),Perturbed,256,55.078125
+tworoom,AP-CEM,Standard,128,46.875
+tworoom,AP-CEM,Perturbed 1,128,44.53125
+tworoom,AP-CEM,Perturbed 2,128,49.21875
+tworoom,AP-CEM,Perturbed,256,46.875
+tworoom,Direct,Standard,128,99.21875
+tworoom,Direct,Perturbed 1,128,100.0
+tworoom,Direct,Perturbed 2,128,100.0
+tworoom,Direct,Perturbed,256,100.0
+tworoom,Rank (final goal),Standard,128,89.0625
+tworoom,Rank (final goal),Perturbed 1,128,85.15625
+tworoom,Rank (final goal),Perturbed 2,128,92.1875
+tworoom,Rank (final goal),Perturbed,256,88.671875
+tworoom,Rank (learned target),Standard,128,96.875
+tworoom,Rank (learned target),Perturbed 1,128,98.4375
+tworoom,Rank (learned target),Perturbed 2,128,98.4375
+tworoom,Rank (learned target),Perturbed,256,98.4375
+tworoom,AP-rank,Standard,128,98.4375
+tworoom,AP-rank,Perturbed 1,128,100.0
+tworoom,AP-rank,Perturbed 2,128,100.0
+tworoom,AP-rank,Perturbed,256,100.0
